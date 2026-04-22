@@ -1,0 +1,21 @@
+pane	default	1	0	:	1	mnemosyne.eis.wwu.edu	:/Users/mclaugtd	1	zsh	:
+pane	default	2	0	:	1	haproxy-public1	:/Users/mclaugtd	0	zsh	:
+pane	default	2	0	:	2	haproxy-public2	:/Users/mclaugtd	1	zsh	:
+pane	default	3	0	:	1	workflow	:/Users/mclaugtd	1	zsh	:
+pane	default	3	0	:	2	jumpbox	:/Users/mclaugtd	0	zsh	:
+pane	default	4	0	:	1	puppetmaster	:/Users/mclaugtd/Documents/Projects/bolt-mclaugtd	1	zsh	:
+pane	default	4	0	:	2	jumpbox	:/Users/mclaugtd/bin/prism-commands	0	zsh	:
+pane	default	5	0	:	1	nasa:mclaugtd	:/Users/mclaugtd/Documents/Projects/bolt-linux-patching	0	zsh	:
+pane	default	5	0	:	2	mnemosyne.eis.wwu.edu	:/Users/mclaugtd/Documents/Projects/bolt-linux-patching	0	watch	:watch -n1 netstat -a | grep ssh | grep ESTABL
+pane	default	5	0	:	3	scm2	:/Users/mclaugtd/Documents/Projects/bolt-linux-patching	1	zsh	:
+pane	default	6	0	:-	1	castest	:/Users/mclaugtd/Documents/Projects/bolt-mclaugtd	1	zsh	:
+pane	default	6	0	:-	2	islandoradb	:/Users/mclaugtd/Documents/Projects/bolt-mclaugtd	0	zsh	:
+pane	default	8	1	:*	1	banimages	:/Users/mclaugtd/Documents/Projects/bolt-mclaugtd	1	zsh	:
+window	default	1	:local	0	:	c55d,299x83,0,0,0	off
+window	default	2	:haproxy	0	:	2768,299x83,0,0{149x83,0,0,1,149x83,150,0,23}	off
+window	default	3	:workflow	0	:	8bd6,299x83,0,0{149x83,0,0,40,149x83,150,0,41}	off
+window	default	4	:puppet	0	:	90ce,299x83,0,0{160x83,0,0,21,138x83,161,0,49}	off
+window	default	5	:patching	0	:	0d4e,299x83,0,0{149x83,0,0[149x41,0,0,25,149x41,0,42,30],149x83,150,0,29}	off
+window	default	6	:puppet certs	0	:-	0bd7,299x83,0,0{149x83,0,0,50,149x83,150,0,51}	off
+window	default	8	:banimages	1	:*	e2e4,299x83,0,0,44	off
+state	default	
