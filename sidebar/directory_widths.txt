@@ -1,4 +1,0 @@
-/Users/mclaugtd/bin	40
-/Users/mclaugtd	40
-/Users/mclaugtd/Documents/Projects/haproxy-builder/foo	40
-/Users/mclaugtd/.tmux	40
